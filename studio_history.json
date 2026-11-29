@@ -61,7 +61,8 @@
     "NeuBench Benchmarks Reveal Up to 40% Speed Gaps Across Hosted AI Endpoints",
     "Hugging Face Users Hit by Malware Hidden in AI Models",
     "Donald Knuth Suspends Error Bounties Over AI-Generated Spam Reports",
-    "How Load Balancers Keep Your Favorite Websites From Crashing Down"
+    "How Load Balancers Keep Your Favorite Websites From Crashing Down",
+    "Google Custom Agent Quota Surge Burns Four Times Faster"
   ],
   "events": [
     {
@@ -716,6 +717,17 @@
       "details": {
         "url": "https://youtube.com/shorts/bgEphm5mViU"
       }
+    },
+    {
+      "time": "2026-11-29 01:54 PM",
+      "type": "video_broadcast",
+      "title": "Google Custom Agent Quota Surge Burns Four Times Faster",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1194,6 +1206,14 @@
       "pillar": "engineering",
       "long_form": true,
       "time": "2026-11-28T22:50:04+00:00"
+    },
+    {
+      "title": "Google Custom Agent Quota Surge Burns Four Times Faster",
+      "series": "google-antigravity-quota-drain",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-11-29T13:54:26+00:00"
     }
   ],
   "youtube_units": {
@@ -1203,7 +1223,7 @@
     "2026-11-25": 4000,
     "2026-11-27": 4000,
     "2026-11-28": 2000,
-    "2026-11-29": 4000
+    "2026-11-29": 6000
   },
   "broadcast_counts": {
     "2026-11-22": 2,
@@ -1212,6 +1232,6 @@
     "2026-11-25": 2,
     "2026-11-27": 2,
     "2026-11-28": 1,
-    "2026-11-29": 1
+    "2026-11-29": 2
   }
 }
