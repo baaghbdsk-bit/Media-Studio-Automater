@@ -119,6 +119,8 @@ jobs:
           PINTEREST_COOKIES_BASE64: ${{ secrets.PINTEREST_COOKIES_BASE64 }}
           THREADS_COOKIES_BASE64: ${{ secrets.THREADS_COOKIES_BASE64 }}
           EDGE_TTS_PROXY: ${{ secrets.EDGE_TTS_PROXY }}
+          INSTAGRAM_ENABLED: 'false'
+          STRICT_PUBLISH_CHANNELS: 'youtube'
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           TOPIC: ${{ github.event.inputs.topic || '' }}
         run: |

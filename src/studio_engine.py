@@ -338,32 +338,35 @@ class StudioEngine:
             console.print(f"[red]YouTube error: {ex}[/red]")
 
         # 3. Publish to Instagram Reel (9:16 Uncropped) with 'Share to Threads' enabled
-        try:
-            ig = InstagramAutomater(headless=True, dry_run=self.dry_run)
-            reel_caption = (
-                f"⚡ {title}\n\n"
-                f"{summary}\n\n"
-                f"💡 Pro-Tip: {pro_tip}\n\n"
-                "📊 Live 260+ model benchmarks: app.neubench.workers.dev\n\n"
-                "#Reels #AI #MachineLearning #DeepLearning #Coding #Tech"
-            )
-            if self.dry_run:
-                console.print(f"[yellow][DRY RUN] Would publish Instagram Reel: {title} (with Share to Threads)[/yellow]")
-                results["instagram_reel"] = True
-            elif not ig.is_session_available():
-                console.print("[yellow]⚠️ Instagram not authenticated. Set INSTAGRAM_COOKIES_BASE64.[/yellow]")
-            elif video_path.is_file():
-                console.print(f"[bold magenta]🎥 Publishing 9:16 Reel to Instagram (@neubench) & Threads...[/bold magenta]")
-                r_ok, r_msg = ig.post_reel(str(video_path), reel_caption)
-                if r_ok:
-                    console.print("[bold green]✅ Instagram Reel published successfully![/bold green]")
+        if os.getenv("INSTAGRAM_ENABLED", "true").strip().lower() not in ("true", "1"):
+            console.print("[yellow]⏭️ Instagram Reel skipped (INSTAGRAM_ENABLED=false).[/yellow]")
+        else:
+            try:
+                ig = InstagramAutomater(headless=True, dry_run=self.dry_run)
+                reel_caption = (
+                    f"⚡ {title}\n\n"
+                    f"{summary}\n\n"
+                    f"💡 Pro-Tip: {pro_tip}\n\n"
+                    "📊 Live 260+ model benchmarks: app.neubench.workers.dev\n\n"
+                    "#Reels #AI #MachineLearning #DeepLearning #Coding #Tech"
+                )
+                if self.dry_run:
+                    console.print(f"[yellow][DRY RUN] Would publish Instagram Reel: {title} (with Share to Threads)[/yellow]")
                     results["instagram_reel"] = True
+                elif not ig.is_session_available():
+                    console.print("[yellow]⚠️ Instagram not authenticated. Set INSTAGRAM_COOKIES_BASE64.[/yellow]")
+                elif video_path.is_file():
+                    console.print(f"[bold magenta]🎥 Publishing 9:16 Reel to Instagram (@neubench) & Threads...[/bold magenta]")
+                    r_ok, r_msg = ig.post_reel(str(video_path), reel_caption)
+                    if r_ok:
+                        console.print("[bold green]✅ Instagram Reel published successfully![/bold green]")
+                        results["instagram_reel"] = True
+                    else:
+                        console.print(f"[yellow]Instagram Reel note: {r_msg}[/yellow]")
                 else:
-                    console.print(f"[yellow]Instagram Reel note: {r_msg}[/yellow]")
-            else:
-                console.print("[yellow]⚠️ Instagram Reel skipped: video rendering failed.[/yellow]")
-        except Exception as ex:
-            console.print(f"[red]Instagram Reel error: {ex}[/red]")
+                    console.print("[yellow]⚠️ Instagram Reel skipped: video rendering failed.[/yellow]")
+            except Exception as ex:
+                console.print(f"[red]Instagram Reel error: {ex}[/red]")
 
         # 4. Publish to Pinterest (Vertical Video Pin)
         try:
