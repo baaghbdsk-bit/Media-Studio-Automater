@@ -62,7 +62,8 @@
     "Hugging Face Users Hit by Malware Hidden in AI Models",
     "Donald Knuth Suspends Error Bounties Over AI-Generated Spam Reports",
     "How Load Balancers Keep Your Favorite Websites From Crashing Down",
-    "Google Custom Agent Quota Surge Burns Four Times Faster"
+    "Google Custom Agent Quota Surge Burns Four Times Faster",
+    "Trump-Backed WLFI Crypto Token Plunges 90 Percent From Peak"
   ],
   "events": [
     {
@@ -728,6 +729,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-11-29 07:44 PM",
+      "type": "video_broadcast",
+      "title": "Trump-Backed WLFI Crypto Token Plunges 90 Percent From Peak",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": false,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1214,24 +1226,32 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-11-29T13:54:26+00:00"
+    },
+    {
+      "title": "Trump-Backed WLFI Crypto Token Plunges 90 Percent From Peak",
+      "series": "wlfi-token-crash",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-11-29T19:44:50+00:00"
     }
   ],
   "youtube_units": {
-    "2026-11-22": 6000,
     "2026-11-23": 6000,
     "2026-11-24": 6000,
     "2026-11-25": 4000,
     "2026-11-27": 4000,
     "2026-11-28": 2000,
-    "2026-11-29": 6000
+    "2026-11-29": 6000,
+    "2026-11-30": 2000
   },
   "broadcast_counts": {
-    "2026-11-22": 2,
     "2026-11-23": 2,
     "2026-11-24": 2,
     "2026-11-25": 2,
     "2026-11-27": 2,
     "2026-11-28": 1,
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 1
   }
 }
