@@ -64,7 +64,8 @@
     "How Load Balancers Keep Your Favorite Websites From Crashing Down",
     "Google Custom Agent Quota Surge Burns Four Times Faster",
     "Trump-Backed WLFI Crypto Token Plunges 90 Percent From Peak",
-    "How Computers Send Big Messages Without Breaking Them Into Pieces"
+    "How Computers Send Big Messages Without Breaking Them Into Pieces",
+    "Allstate IT Outage Enters Second Week As Staff Turn To Reddit"
   ],
   "events": [
     {
@@ -749,6 +750,17 @@
       "details": {
         "url": "https://youtube.com/shorts/WR6_4B13b3o"
       }
+    },
+    {
+      "time": "2026-12-01 07:38 AM",
+      "type": "video_broadcast",
+      "title": "Allstate IT Outage Enters Second Week As Staff Turn To Reddit",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1251,24 +1263,32 @@
       "pillar": "foundations",
       "long_form": true,
       "time": "2026-11-29T23:07:30+00:00"
+    },
+    {
+      "title": "Allstate IT Outage Enters Second Week As Staff Turn To Reddit",
+      "series": "allstate-reddit-outage",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-01T07:38:26+00:00"
     }
   ],
   "youtube_units": {
-    "2026-11-23": 6000,
     "2026-11-24": 6000,
     "2026-11-25": 4000,
     "2026-11-27": 4000,
     "2026-11-28": 2000,
     "2026-11-29": 6000,
-    "2026-11-30": 4000
+    "2026-11-30": 4000,
+    "2026-12-01": 2000
   },
   "broadcast_counts": {
-    "2026-11-23": 2,
     "2026-11-24": 2,
     "2026-11-25": 2,
     "2026-11-27": 2,
     "2026-11-28": 1,
     "2026-11-29": 2,
-    "2026-11-30": 1
+    "2026-11-30": 1,
+    "2026-12-01": 1
   }
 }
