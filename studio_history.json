@@ -67,7 +67,8 @@
     "How Computers Send Big Messages Without Breaking Them Into Pieces",
     "Allstate IT Outage Enters Second Week As Staff Turn To Reddit",
     "Amazon Releases Ergo Open Weights Model for Fast Computing",
-    "Claude Is Now Available Directly On Your Apple Watch"
+    "Claude Is Now Available Directly On Your Apple Watch",
+    "How Engineers Build Redundant Bridges That Never Fall Down"
   ],
   "events": [
     {
@@ -785,6 +786,14 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-02 02:23 PM",
+      "type": "explainer_video",
+      "title": "How Engineers Build Redundant Bridges That Never Fall Down",
+      "details": {
+        "url": "https://youtube.com/shorts/38jjeXhQijY"
+      }
     }
   ],
   "topic_log": [
@@ -1311,6 +1320,14 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-02T09:39:46+00:00"
+    },
+    {
+      "title": "How Engineers Build Redundant Bridges That Never Fall Down",
+      "series": "system-redundancy",
+      "audience": "beginner",
+      "pillar": "engineering",
+      "long_form": true,
+      "time": "2026-12-02T14:23:17+00:00"
     }
   ],
   "youtube_units": {
@@ -1320,7 +1337,7 @@
     "2026-11-29": 6000,
     "2026-11-30": 4000,
     "2026-12-01": 2000,
-    "2026-12-02": 4000
+    "2026-12-02": 6000
   },
   "broadcast_counts": {
     "2026-11-25": 2,
