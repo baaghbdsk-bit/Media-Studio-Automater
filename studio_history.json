@@ -66,7 +66,8 @@
     "Trump-Backed WLFI Crypto Token Plunges 90 Percent From Peak",
     "How Computers Send Big Messages Without Breaking Them Into Pieces",
     "Allstate IT Outage Enters Second Week As Staff Turn To Reddit",
-    "Amazon Releases Ergo Open Weights Model for Fast Computing"
+    "Amazon Releases Ergo Open Weights Model for Fast Computing",
+    "Claude Is Now Available Directly On Your Apple Watch"
   ],
   "events": [
     {
@@ -773,6 +774,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-02 09:39 AM",
+      "type": "video_broadcast",
+      "title": "Claude Is Now Available Directly On Your Apple Watch",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1291,6 +1303,14 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-02T06:11:49+00:00"
+    },
+    {
+      "title": "Claude Is Now Available Directly On Your Apple Watch",
+      "series": "claude-watch-integration",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-02T09:39:46+00:00"
     }
   ],
   "youtube_units": {
@@ -1300,7 +1320,7 @@
     "2026-11-29": 6000,
     "2026-11-30": 4000,
     "2026-12-01": 2000,
-    "2026-12-02": 2000
+    "2026-12-02": 4000
   },
   "broadcast_counts": {
     "2026-11-25": 2,
@@ -1309,6 +1329,6 @@
     "2026-11-29": 2,
     "2026-11-30": 1,
     "2026-12-01": 1,
-    "2026-12-02": 1
+    "2026-12-02": 2
   }
 }
