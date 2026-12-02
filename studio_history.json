@@ -65,7 +65,8 @@
     "Google Custom Agent Quota Surge Burns Four Times Faster",
     "Trump-Backed WLFI Crypto Token Plunges 90 Percent From Peak",
     "How Computers Send Big Messages Without Breaking Them Into Pieces",
-    "Allstate IT Outage Enters Second Week As Staff Turn To Reddit"
+    "Allstate IT Outage Enters Second Week As Staff Turn To Reddit",
+    "Amazon Releases Ergo Open Weights Model for Fast Computing"
   ],
   "events": [
     {
@@ -761,6 +762,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-02 06:11 AM",
+      "type": "video_broadcast",
+      "title": "Amazon Releases Ergo Open Weights Model for Fast Computing",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1271,24 +1283,32 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-01T07:38:26+00:00"
+    },
+    {
+      "title": "Amazon Releases Ergo Open Weights Model for Fast Computing",
+      "series": "amazon-ergo-release",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-02T06:11:49+00:00"
     }
   ],
   "youtube_units": {
-    "2026-11-24": 6000,
     "2026-11-25": 4000,
     "2026-11-27": 4000,
     "2026-11-28": 2000,
     "2026-11-29": 6000,
     "2026-11-30": 4000,
-    "2026-12-01": 2000
+    "2026-12-01": 2000,
+    "2026-12-02": 2000
   },
   "broadcast_counts": {
-    "2026-11-24": 2,
     "2026-11-25": 2,
     "2026-11-27": 2,
     "2026-11-28": 1,
     "2026-11-29": 2,
     "2026-11-30": 1,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-02": 1
   }
 }
