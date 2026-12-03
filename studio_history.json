@@ -70,7 +70,8 @@
     "Claude Is Now Available Directly On Your Apple Watch",
     "How Engineers Build Redundant Bridges That Never Fall Down",
     "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
-    "NSA advises immediate transition to post-quantum cryptography"
+    "NSA advises immediate transition to post-quantum cryptography",
+    "How Artificial Intelligence Learns to Talk Back Instantly"
   ],
   "events": [
     {
@@ -818,6 +819,14 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-03 06:40 PM",
+      "type": "explainer_video",
+      "title": "How Artificial Intelligence Learns to Talk Back Instantly",
+      "details": {
+        "url": "https://youtube.com/shorts/CDJynuC7Ii8"
+      }
     }
   ],
   "topic_log": [
@@ -1368,6 +1377,14 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-03T14:04:17+00:00"
+    },
+    {
+      "title": "How Artificial Intelligence Learns to Talk Back Instantly",
+      "series": "speculative-decoding",
+      "audience": "beginner",
+      "pillar": "ai_systems",
+      "long_form": true,
+      "time": "2026-12-03T18:40:56+00:00"
     }
   ],
   "youtube_units": {
@@ -1377,7 +1394,8 @@
     "2026-11-30": 4000,
     "2026-12-01": 2000,
     "2026-12-02": 6000,
-    "2026-12-03": 4000
+    "2026-12-03": 4000,
+    "2026-12-04": 2000
   },
   "broadcast_counts": {
     "2026-11-27": 2,
