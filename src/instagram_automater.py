@@ -137,6 +137,20 @@ class InstagramAutomater:
             # A navigation error is inconclusive, not proof of failure.
             return True
 
+    def _session_requires_relogin(self, page) -> bool:
+        """Detect Instagram's 'Continue as <account>' re-auth picker.
+
+        Expired-invalid sessions often keep cookies with future expiry dates,
+        so an offline cookie check alone cannot catch this. The page shows an
+        account picker instead of the Create control.
+        """
+        try:
+            picker = page.locator('[role="button"][aria-label^="Continue"]').count() > 0
+            create = page.locator('svg[aria-label="New post"]').count() > 0
+            return picker and not create
+        except Exception:
+            return False
+
     def _select_crop_ratio(self, page, preferred_ratios: List[str]):
         """Selects aspect ratio in Instagram web composer to avoid automatic square cropping."""
         try:
@@ -210,6 +224,15 @@ class InstagramAutomater:
                 page.wait_for_timeout(4000)
                 if "login" in page.url.lower():
                     return False, "Instagram session expired or requires login."
+                if self._session_requires_relogin(page):
+                    msg = (
+                        "Instagram session requires re-login: account picker shown. "
+                        "Run 'python scripts/login_instagram.py' and refresh INSTAGRAM_COOKIES_BASE64."
+                    )
+                    print(f"[InstagramAutomater] ❌ {msg}")
+                    self.last_outcome_unknown = False
+                    self.last_message = msg
+                    return False, msg
 
                 # Dismiss 'Not Now' notification popups
                 for dismiss_text in ["Not Now", "Cancel", "Decline optional cookies"]:
@@ -373,6 +396,15 @@ class InstagramAutomater:
                 page.wait_for_timeout(4000)
                 if "login" in page.url.lower():
                     return False, "Instagram session expired or requires login."
+                if self._session_requires_relogin(page):
+                    msg = (
+                        "Instagram session requires re-login: account picker shown. "
+                        "Run 'python scripts/login_instagram.py' and refresh INSTAGRAM_COOKIES_BASE64."
+                    )
+                    print(f"[InstagramAutomater] ❌ {msg}")
+                    self.last_outcome_unknown = False
+                    self.last_message = msg
+                    return False, msg
 
                 for dismiss_text in ["Not Now", "Cancel", "Decline optional cookies"]:
                     try:
