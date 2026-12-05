@@ -71,7 +71,8 @@
     "How Engineers Build Redundant Bridges That Never Fall Down",
     "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
     "NSA advises immediate transition to post-quantum cryptography",
-    "How Artificial Intelligence Learns to Talk Back Instantly"
+    "How Artificial Intelligence Learns to Talk Back Instantly",
+    "How Computers Use Checksums to Catch Sneaky Data Mistakes"
   ],
   "events": [
     {
@@ -827,6 +828,14 @@
       "details": {
         "url": "https://youtube.com/shorts/CDJynuC7Ii8"
       }
+    },
+    {
+      "time": "2026-12-05 11:05 PM",
+      "type": "explainer_video",
+      "title": "How Computers Use Checksums to Catch Sneaky Data Mistakes",
+      "details": {
+        "url": "https://youtube.com/shorts/jXcHmN6sYW0"
+      }
     }
   ],
   "topic_log": [
@@ -1385,17 +1394,24 @@
       "pillar": "ai_systems",
       "long_form": true,
       "time": "2026-12-03T18:40:56+00:00"
+    },
+    {
+      "title": "How Computers Use Checksums to Catch Sneaky Data Mistakes",
+      "series": "data-integrity",
+      "audience": "beginner",
+      "pillar": "foundations",
+      "long_form": true,
+      "time": "2026-12-05T23:05:35+00:00"
     }
   ],
   "youtube_units": {
-    "2026-11-27": 4000,
-    "2026-11-28": 2000,
     "2026-11-29": 6000,
     "2026-11-30": 4000,
     "2026-12-01": 2000,
     "2026-12-02": 6000,
     "2026-12-03": 4000,
-    "2026-12-04": 2000
+    "2026-12-04": 2000,
+    "2026-12-06": 2000
   },
   "broadcast_counts": {
     "2026-11-27": 2,
