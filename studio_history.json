@@ -74,7 +74,8 @@
     "How Artificial Intelligence Learns to Talk Back Instantly",
     "How Computers Use Checksums to Catch Sneaky Data Mistakes",
     "OpenAI And Anthropic Address New Cryptography Vulnerabilities Together",
-    "Pangram CEO Admits AI Detection Tools Are Not Infallible"
+    "Pangram CEO Admits AI Detection Tools Are Not Infallible",
+    "How AI Uses Post-It Notes to Never Forget Your Conversation"
   ],
   "events": [
     {
@@ -860,6 +861,14 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-06 11:09 PM",
+      "type": "explainer_video",
+      "title": "How AI Uses Post-It Notes to Never Forget Your Conversation",
+      "details": {
+        "url": "https://youtube.com/shorts/aW-ouoCCRb4"
+      }
     }
   ],
   "topic_log": [
@@ -1442,6 +1451,14 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-06T19:41:18+00:00"
+    },
+    {
+      "title": "How AI Uses Post-It Notes to Never Forget Your Conversation",
+      "series": "kv-caching",
+      "audience": "beginner",
+      "pillar": "ai_systems",
+      "long_form": true,
+      "time": "2026-12-06T23:09:40+00:00"
     }
   ],
   "youtube_units": {
@@ -1451,7 +1468,7 @@
     "2026-12-03": 4000,
     "2026-12-04": 2000,
     "2026-12-06": 4000,
-    "2026-12-07": 2000
+    "2026-12-07": 4000
   },
   "broadcast_counts": {
     "2026-11-30": 1,
