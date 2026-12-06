@@ -72,7 +72,8 @@
     "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
     "NSA advises immediate transition to post-quantum cryptography",
     "How Artificial Intelligence Learns to Talk Back Instantly",
-    "How Computers Use Checksums to Catch Sneaky Data Mistakes"
+    "How Computers Use Checksums to Catch Sneaky Data Mistakes",
+    "OpenAI And Anthropic Address New Cryptography Vulnerabilities Together"
   ],
   "events": [
     {
@@ -836,6 +837,17 @@
       "details": {
         "url": "https://youtube.com/shorts/jXcHmN6sYW0"
       }
+    },
+    {
+      "time": "2026-12-06 02:40 PM",
+      "type": "video_broadcast",
+      "title": "OpenAI And Anthropic Address New Cryptography Vulnerabilities Together",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1402,6 +1414,14 @@
       "pillar": "foundations",
       "long_form": true,
       "time": "2026-12-05T23:05:35+00:00"
+    },
+    {
+      "title": "OpenAI And Anthropic Address New Cryptography Vulnerabilities Together",
+      "series": "crypto-vulnerability-statement",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-06T14:40:25+00:00"
     }
   ],
   "youtube_units": {
@@ -1411,15 +1431,14 @@
     "2026-12-02": 6000,
     "2026-12-03": 4000,
     "2026-12-04": 2000,
-    "2026-12-06": 2000
+    "2026-12-06": 4000
   },
   "broadcast_counts": {
-    "2026-11-27": 2,
-    "2026-11-28": 1,
     "2026-11-29": 2,
     "2026-11-30": 1,
     "2026-12-01": 1,
     "2026-12-02": 2,
-    "2026-12-03": 2
+    "2026-12-03": 2,
+    "2026-12-06": 1
   }
 }
