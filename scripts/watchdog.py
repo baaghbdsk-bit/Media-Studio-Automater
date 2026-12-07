@@ -138,8 +138,6 @@ def check_and_heal():
     if missed_slot:
         print("[Watchdog] 🚨 Triggering autonomous catch-up broadcast now...")
         action = "schedule-autopilot"
-        if current_hour_float >= 21.5:
-            action = "long-explainer"
         res = subprocess.run(
             ["gh", "workflow", "run", "media_studio.yml", "-f", f"action={action}", "-f", "dry_run=false"],
             capture_output=True,

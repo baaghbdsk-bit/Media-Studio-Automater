@@ -531,10 +531,6 @@ class StudioEngine:
         1. Selects exactly ONE fresh, non-duplicate topic for this slot.
         2. Produces and publishes the 9:16 Short/Reel/Pin/Thread broadcast.
         3. Permanently records the topic so the next cycle chooses a new one.
-
-        The 16:9 long-form video runs in its own 21:30 IST slot
-        (``run_long_explainer_slot``). On long-form days the 19:30 short is
-        skipped so the daily YouTube API quota can absorb the long upload.
         """
         report: Dict[str, Any] = {"broadcast_results": {}}
         console.print("\n[bold cyan]⏰ Scheduled Autopilot Heartbeat Triggered...[/bold cyan]")
@@ -546,27 +542,6 @@ class StudioEngine:
                 "scheduled slot.[/yellow]"
             )
             return {"broadcast_results": {}, "skipped": "daily_cap_reached"}
-
-        # Quota guard: on long-form days the evening short is skipped ONLY IF
-        # remaining daily budget is insufficient for both this short and tonight's long form.
-        if (
-            self._is_evening_short_slot()
-            and self.is_alternate_day_for_explainer()
-            and (self._youtube_budget_left() < (self.YOUTUBE_UPLOAD_UNITS * 2))
-        ):
-            console.print(
-                "[yellow]🛡️ 19:30 IST short skipped: quota reserved for tonight's "
-                "21:30 IST long-form upload.[/yellow]"
-            )
-            if not self.dry_run:
-                self.record_event(
-                    "slot_skipped", "quota_reserved_for_long_form",
-                    {"slot": "19:30 IST"},
-                )
-            return {
-                "broadcast_results": {},
-                "skipped": "quota_reserved_for_long_form",
-            }
 
         # 1. Select ONE fresh topic levelled for this slot's audience/pillar
         audience, pillar = self._slot_context()
