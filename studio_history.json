@@ -75,7 +75,8 @@
     "How Computers Use Checksums to Catch Sneaky Data Mistakes",
     "OpenAI And Anthropic Address New Cryptography Vulnerabilities Together",
     "Pangram CEO Admits AI Detection Tools Are Not Infallible",
-    "How AI Uses Post-It Notes to Never Forget Your Conversation"
+    "How AI Uses Post-It Notes to Never Forget Your Conversation",
+    "DoorDash Partners With Instinct to Automate Deliveries With AI Agents"
   ],
   "events": [
     {
@@ -869,6 +870,17 @@
       "details": {
         "url": "https://youtube.com/shorts/aW-ouoCCRb4"
       }
+    },
+    {
+      "time": "2026-12-08 05:31 AM",
+      "type": "video_broadcast",
+      "title": "DoorDash Partners With Instinct to Automate Deliveries With AI Agents",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1459,23 +1471,31 @@
       "pillar": "ai_systems",
       "long_form": true,
       "time": "2026-12-06T23:09:40+00:00"
+    },
+    {
+      "title": "DoorDash Partners With Instinct to Automate Deliveries With AI Agents",
+      "series": "instinct-doordash-ai-delivery",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-08T05:31:41+00:00"
     }
   ],
   "youtube_units": {
-    "2026-11-30": 4000,
     "2026-12-01": 2000,
     "2026-12-02": 6000,
     "2026-12-03": 4000,
     "2026-12-04": 2000,
     "2026-12-06": 4000,
-    "2026-12-07": 4000
+    "2026-12-07": 4000,
+    "2026-12-08": 2000
   },
   "broadcast_counts": {
-    "2026-11-30": 1,
     "2026-12-01": 1,
     "2026-12-02": 2,
     "2026-12-03": 2,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   }
 }
