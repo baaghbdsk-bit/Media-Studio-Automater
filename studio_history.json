@@ -78,7 +78,8 @@
     "How AI Uses Post-It Notes to Never Forget Your Conversation",
     "DoorDash Partners With Instinct to Automate Deliveries With AI Agents",
     "AI Drug Startup Valkai Hits One Point Five Billion Valuation",
-    "Nvidia Warns Investors of Massive Risks Across China and Neoclouds"
+    "Nvidia Warns Investors of Massive Risks Across China and Neoclouds",
+    "Runlayer Raises $90 Million in One Week From Tech Heavyweights"
   ],
   "events": [
     {
@@ -905,6 +906,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-11 04:57 AM",
+      "type": "video_broadcast",
+      "title": "Runlayer Raises $90 Million in One Week From Tech Heavyweights",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1519,21 +1531,29 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-10T10:58:08+00:00"
+    },
+    {
+      "title": "Runlayer Raises $90 Million in One Week From Tech Heavyweights",
+      "series": "runlayer-90m-round",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-11T04:57:29+00:00"
     }
   ],
   "youtube_units": {
-    "2026-12-03": 4000,
     "2026-12-04": 2000,
     "2026-12-06": 4000,
     "2026-12-07": 4000,
     "2026-12-08": 2000,
-    "2026-12-10": 4000
+    "2026-12-10": 4000,
+    "2026-12-11": 2000
   },
   "broadcast_counts": {
-    "2026-12-03": 2,
     "2026-12-06": 1,
     "2026-12-07": 1,
     "2026-12-08": 1,
-    "2026-12-10": 2
+    "2026-12-10": 2,
+    "2026-12-11": 1
   }
 }
