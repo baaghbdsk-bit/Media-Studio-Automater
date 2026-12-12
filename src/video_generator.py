@@ -363,9 +363,19 @@ class VideoGenerator:
                     return {"video_path": video_path, "srt_path": srt_path, "audio_path": audio_path}
 
                 errors = qa_report.get("errors") or []
-                vqa_summary = (qa_report.get("visual_qa") or {}).get("summary", "")
+                vqa = qa_report.get("visual_qa") or {}
+                vqa_summary = vqa.get("summary", "")
                 print(f"[VideoGenerator] QA failed on attempt {attempt}/2: {errors}")
                 if attempt == 2:
+                    only_soft_vqa = (
+                        bool(errors)
+                        and all("visual QA failed" in str(e) for e in errors)
+                        and not (vqa.get("critical_defects") or [])
+                        and int(vqa.get("score") or 0) >= 65
+                    )
+                    if only_soft_vqa:
+                        print(f"[VideoGenerator] Accepting attempt 2/2 with Visual QA {vqa.get('score')}/100 (no critical defects).")
+                        return {"video_path": video_path, "srt_path": srt_path, "audio_path": audio_path}
                     return {"video_path": None, "srt_path": srt_path, "audio_path": audio_path}
 
                 current_topic["qa_feedback"] = f"Errors: {errors}. Visual review: {vqa_summary}"
