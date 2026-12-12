@@ -333,13 +333,18 @@ def synthesize_scenes(scenes: List[Dict[str, Any]], work_dir: Path) -> Tuple[Lis
 
         ok = False
         for v in (DEFAULT_VOICE, *FALLBACK_VOICES):
-            try:
-                asyncio.run(_tts_save(spoken, mp3_path, v))
-                if mp3_path.exists() and mp3_path.stat().st_size > 512:
-                    ok = True
-                    break
-            except Exception as exc:
-                print(f"[ProShortEngine] TTS {v} failed on scene {idx}: {exc}")
+            for attempt in range(2):
+                try:
+                    asyncio.run(_tts_save(spoken, mp3_path, v))
+                    if mp3_path.exists() and mp3_path.stat().st_size > 512:
+                        ok = True
+                        break
+                except Exception as exc:
+                    print(f"[ProShortEngine] TTS {v} failed on scene {idx} (attempt {attempt + 1}/2): {exc}")
+                    if attempt == 0:
+                        time.sleep(1.0)
+            if ok:
+                break
         if not ok:
             raise RuntimeError(f"All TTS voices failed on scene {idx}")
 
