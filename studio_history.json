@@ -79,7 +79,8 @@
     "DoorDash Partners With Instinct to Automate Deliveries With AI Agents",
     "AI Drug Startup Valkai Hits One Point Five Billion Valuation",
     "Nvidia Warns Investors of Massive Risks Across China and Neoclouds",
-    "Runlayer Raises $90 Million in One Week From Tech Heavyweights"
+    "Runlayer Raises $90 Million in One Week From Tech Heavyweights",
+    "Google Pauses Mercor Data Labeling Startup Work"
   ],
   "events": [
     {
@@ -917,6 +918,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-13 03:35 AM",
+      "type": "video_broadcast",
+      "title": "Google Pauses Mercor Data Labeling Startup Work",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1539,6 +1551,14 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-11T04:57:29+00:00"
+    },
+    {
+      "title": "Google Pauses Mercor Data Labeling Startup Work",
+      "series": "google-mercor-pause",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-13T03:35:04+00:00"
     }
   ],
   "youtube_units": {
@@ -1554,6 +1574,7 @@
     "2026-12-07": 1,
     "2026-12-08": 1,
     "2026-12-10": 2,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-13": 1
   }
 }
