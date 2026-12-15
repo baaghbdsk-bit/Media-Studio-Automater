@@ -12,6 +12,7 @@ import json
 import os
 import re
 import subprocess
+import time
 import wave
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -342,9 +343,18 @@ def synthesize_scenes(scenes: List[Dict[str, Any]], work_dir: Path) -> Tuple[Lis
                 except Exception as exc:
                     print(f"[ProShortEngine] TTS {v} failed on scene {idx} (attempt {attempt + 1}/2): {exc}")
                     if attempt == 0:
-                        time.sleep(1.0)
+                        time.sleep(1.5)
             if ok:
                 break
+        if not ok:
+            try:
+                from gtts import gTTS
+                gTTS(text=spoken, lang="en").save(str(mp3_path))
+                if mp3_path.exists() and mp3_path.stat().st_size > 512:
+                    ok = True
+                    print(f"[ProShortEngine] Used gTTS fallback on scene {idx}")
+            except Exception as gtts_exc:
+                print(f"[ProShortEngine] gTTS fallback failed on scene {idx}: {gtts_exc}")
         if not ok:
             raise RuntimeError(f"All TTS voices failed on scene {idx}")
 
