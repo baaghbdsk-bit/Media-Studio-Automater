@@ -116,9 +116,14 @@ class YouTubeAutomater:
             logger.error(f"Video file not found: {video_path}")
             return None
 
-        # Guarantee #Shorts is present in title/tags for YouTube Shorts classification
-        if "#Shorts" not in title and "#shorts" not in title:
-            title = f"{title} #Shorts"
+        # Keep title compact (<60 chars) so mobile doesn't truncate, and never slice #Shorts
+        clean_title = " ".join(str(title or "AI Explained").split())
+        if "#shorts" not in clean_title.lower():
+            if len(clean_title) > 48:
+                clean_title = clean_title[:48].rsplit(" ", 1)[0].rstrip(".,:;-")
+            title = f"{clean_title} #Shorts"
+        else:
+            title = clean_title[:95]
 
         default_tags = ["Shorts", "AI", "MachineLearning", "Python", "DeepLearning", "Tech"]
         if tags:

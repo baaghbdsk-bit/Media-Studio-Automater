@@ -304,7 +304,12 @@ class StudioEngine:
         try:
             yt = YouTubeAutomater()
             is_news = str(topic.get("pillar") or "").upper() == "NEWS"
-            yt_title = (f"{title} #Shorts" if is_news else f"{title} Explained #Shorts")[:90]
+            base_title = " ".join(str(title or "").split())
+            if not is_news and len(base_title) <= 38:
+                base_title = f"{base_title} Explained"
+            elif len(base_title) > 48:
+                base_title = base_title[:48].rsplit(" ", 1)[0].rstrip(".,:;-")
+            yt_title = f"{base_title} #Shorts #AI"
             yt_desc = (
                 f"⚡ {title}: {summary}\n\n"
                 f"💡 Engineering Rule: {pro_tip}\n\n"
@@ -593,9 +598,15 @@ class StudioEngine:
         if not yt.is_authenticated:
             console.print("[yellow]YouTube not authenticated.[/yellow]")
             return False
+        is_news = str(topic.get("pillar") or "").upper() == "NEWS"
+        base_title = " ".join(str(title or "").split())
+        if not is_news and len(base_title) <= 38:
+            base_title = f"{base_title} Explained"
+        elif len(base_title) > 48:
+            base_title = base_title[:48].rsplit(" ", 1)[0].rstrip(".,:;-")
         res = yt.upload_short(
             video_path=str(vpath),
-            title=(f"{title} #Shorts" if str(topic.get("pillar") or "").upper() == "NEWS" else f"{title} Explained #Shorts")[:90],
+            title=f"{base_title} #Shorts #AI",
             description=f"⚡ {title}: {topic.get('summary', '')}\n\n💡 Pro-Tip: {topic.get('pro_tip', '')}\n\n#Shorts #AI",
             srt_path=str(srt_path) if srt_path and srt_path.exists() else None
         )
