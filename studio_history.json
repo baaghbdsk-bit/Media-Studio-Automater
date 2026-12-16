@@ -82,7 +82,8 @@
     "Runlayer Raises $90 Million in One Week From Tech Heavyweights",
     "Google Pauses Mercor Data Labeling Startup Work",
     "Tetris Blocks Are Actually Stopping Sophisticated AI Cyberattacks Right Now",
-    "Anthropic Surveyed 490k Claude Users and Safety Was Their Top Request"
+    "Anthropic Surveyed 490k Claude Users and Safety Was Their Top Request",
+    "Allstate Confirms Tech Outage Was Triggered by AI-Driven Cyberattacks"
   ],
   "events": [
     {
@@ -953,6 +954,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-16 05:31 AM",
+      "type": "video_broadcast",
+      "title": "Allstate Confirms Tech Outage Was Triggered by AI-Driven Cyberattacks",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1599,22 +1611,28 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-14T02:48:48+00:00"
+    },
+    {
+      "title": "Allstate Confirms Tech Outage Was Triggered by AI-Driven Cyberattacks",
+      "series": "allstate-cyber-incident",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-16T05:31:16+00:00"
     }
   ],
   "youtube_units": {
-    "2026-12-07": 4000,
-    "2026-12-08": 2000,
     "2026-12-10": 4000,
     "2026-12-11": 2000,
     "2026-12-13": 2000,
-    "2026-12-14": 2000
+    "2026-12-14": 2000,
+    "2026-12-16": 2000
   },
   "broadcast_counts": {
-    "2026-12-07": 1,
-    "2026-12-08": 1,
     "2026-12-10": 2,
     "2026-12-11": 1,
     "2026-12-13": 2,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-16": 1
   }
 }
