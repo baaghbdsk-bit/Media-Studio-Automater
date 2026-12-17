@@ -84,7 +84,8 @@
     "Tetris Blocks Are Actually Stopping Sophisticated AI Cyberattacks Right Now",
     "Anthropic Surveyed 490k Claude Users and Safety Was Their Top Request",
     "Allstate Confirms Tech Outage Was Triggered by AI-Driven Cyberattacks",
-    "Google Lets Schools Turn Off AI in Search"
+    "Google Lets Schools Turn Off AI in Search",
+    "Meta Brings Image And Video Generation To Muse"
   ],
   "events": [
     {
@@ -977,6 +978,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-17 08:56 AM",
+      "type": "video_broadcast",
+      "title": "Meta Brings Image And Video Generation To Muse",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1639,6 +1651,14 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-16T20:33:40+00:00"
+    },
+    {
+      "title": "Meta Brings Image And Video Generation To Muse",
+      "series": "meta-muse-media-generation",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-17T08:56:55+00:00"
     }
   ],
   "youtube_units": {
@@ -1647,7 +1667,7 @@
     "2026-12-13": 2000,
     "2026-12-14": 2000,
     "2026-12-16": 2000,
-    "2026-12-17": 2000
+    "2026-12-17": 4000
   },
   "broadcast_counts": {
     "2026-12-10": 2,
@@ -1655,6 +1675,6 @@
     "2026-12-13": 2,
     "2026-12-14": 1,
     "2026-12-16": 1,
-    "2026-12-17": 1
+    "2026-12-17": 2
   }
 }
