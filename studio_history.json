@@ -85,7 +85,8 @@
     "Anthropic Surveyed 490k Claude Users and Safety Was Their Top Request",
     "Allstate Confirms Tech Outage Was Triggered by AI-Driven Cyberattacks",
     "Google Lets Schools Turn Off AI in Search",
-    "Meta Brings Image And Video Generation To Muse"
+    "Meta Brings Image And Video Generation To Muse",
+    "Quantized FP8 Cuts Autonomous Coding Agent Accuracy"
   ],
   "events": [
     {
@@ -989,6 +990,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-18 09:08 AM",
+      "type": "video_broadcast",
+      "title": "Quantized FP8 Cuts Autonomous Coding Agent Accuracy",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1659,22 +1671,30 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-17T08:56:55+00:00"
+    },
+    {
+      "title": "Quantized FP8 Cuts Autonomous Coding Agent Accuracy",
+      "series": "quantized-fp8-coding-agents",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-18T09:08:32+00:00"
     }
   ],
   "youtube_units": {
-    "2026-12-10": 4000,
     "2026-12-11": 2000,
     "2026-12-13": 2000,
     "2026-12-14": 2000,
     "2026-12-16": 2000,
-    "2026-12-17": 4000
+    "2026-12-17": 4000,
+    "2026-12-18": 2000
   },
   "broadcast_counts": {
-    "2026-12-10": 2,
     "2026-12-11": 1,
     "2026-12-13": 2,
     "2026-12-14": 1,
     "2026-12-16": 1,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 1
   }
 }
