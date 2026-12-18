@@ -1,10 +1,8 @@
 name: Media Studio Cloud Autopilot (YouTube Shorts, Instagram Reels, Pinterest, Threads)
 
+# Triggered on exact schedule by cron-job.org (5:20 PM & 9:10 PM IST) via
+# workflow_dispatch to avoid GitHub Actions' 4-5 hour cron queue delay.
 on:
-  schedule:
-    # 2 short-form slots at ~17:30 and ~21:30 IST (UTC+05:30).
-    # Uses off-peak minute (:55 -> 17:25 and 21:25 IST) to avoid GitHub Actions :00 queue drops.
-    - cron: '55 11,15 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
