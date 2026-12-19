@@ -87,7 +87,8 @@
     "Google Lets Schools Turn Off AI in Search",
     "Meta Brings Image And Video Generation To Muse",
     "Quantized FP8 Cuts Autonomous Coding Agent Accuracy",
-    "Thinking Machines Finally Ships Its Real-Time AI Model Preview"
+    "Thinking Machines Finally Ships Its Real-Time AI Model Preview",
+    "Martin Casado Says AI Cyber Apocalypse Is Not Real"
   ],
   "events": [
     {
@@ -1013,6 +1014,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-19 08:47 AM",
+      "type": "video_broadcast",
+      "title": "Martin Casado Says AI Cyber Apocalypse Is Not Real",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1699,22 +1711,30 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-18T16:50:42+00:00"
+    },
+    {
+      "title": "Martin Casado Says AI Cyber Apocalypse Is Not Real",
+      "series": "casado-ai-security-apocalypse",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-19T08:47:18+00:00"
     }
   ],
   "youtube_units": {
-    "2026-12-11": 2000,
     "2026-12-13": 2000,
     "2026-12-14": 2000,
     "2026-12-16": 2000,
     "2026-12-17": 4000,
-    "2026-12-18": 4000
+    "2026-12-18": 4000,
+    "2026-12-19": 2000
   },
   "broadcast_counts": {
-    "2026-12-11": 1,
     "2026-12-13": 2,
     "2026-12-14": 1,
     "2026-12-16": 1,
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 1
   }
 }
