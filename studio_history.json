@@ -91,7 +91,8 @@
     "Martin Casado Says AI Cyber Apocalypse Is Not Real",
     "a16z star Martin Casado on why we shouldn’t fear an AI security.",
     "FAA Whistleblower Claims New AI System Leaves Air Controllers Frustrated",
-    "Anthropic Safety Restrictions Spark Competitor Kneecapping Debate"
+    "Anthropic Safety Restrictions Spark Competitor Kneecapping Debate",
+    "EY Study Finds Employees Waste Hours Checking AI Agent Output"
   ],
   "events": [
     {
@@ -1061,6 +1062,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-21 06:23 AM",
+      "type": "video_broadcast",
+      "title": "EY Study Finds Employees Waste Hours Checking AI Agent Output",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1779,6 +1791,14 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-20T12:10:20+00:00"
+    },
+    {
+      "title": "EY Study Finds Employees Waste Hours Checking AI Agent Output",
+      "series": "ai-labor-verification",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-21T06:23:38+00:00"
     }
   ],
   "youtube_units": {
@@ -1791,12 +1811,12 @@
     "2026-12-20": 4000
   },
   "broadcast_counts": {
-    "2026-12-13": 2,
     "2026-12-14": 1,
     "2026-12-16": 1,
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 2,
+    "2026-12-21": 1
   }
 }
