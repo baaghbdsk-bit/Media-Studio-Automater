@@ -92,7 +92,8 @@
     "a16z star Martin Casado on why we shouldn’t fear an AI security.",
     "FAA Whistleblower Claims New AI System Leaves Air Controllers Frustrated",
     "Anthropic Safety Restrictions Spark Competitor Kneecapping Debate",
-    "EY Study Finds Employees Waste Hours Checking AI Agent Output"
+    "EY Study Finds Employees Waste Hours Checking AI Agent Output",
+    "US Senate Passes Strict New Chip Export Controls"
   ],
   "events": [
     {
@@ -1073,6 +1074,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-21 11:57 AM",
+      "type": "video_broadcast",
+      "title": "US Senate Passes Strict New Chip Export Controls",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1799,6 +1811,14 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-21T06:23:38+00:00"
+    },
+    {
+      "title": "US Senate Passes Strict New Chip Export Controls",
+      "series": "us-senate-chip-exports",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-21T11:57:33+00:00"
     }
   ],
   "youtube_units": {
@@ -1817,6 +1837,6 @@
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 1
+    "2026-12-21": 2
   }
 }
