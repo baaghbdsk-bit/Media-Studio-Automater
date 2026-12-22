@@ -93,7 +93,8 @@
     "FAA Whistleblower Claims New AI System Leaves Air Controllers Frustrated",
     "Anthropic Safety Restrictions Spark Competitor Kneecapping Debate",
     "EY Study Finds Employees Waste Hours Checking AI Agent Output",
-    "US Senate Passes Strict New Chip Export Controls"
+    "US Senate Passes Strict New Chip Export Controls",
+    "OpenAI Relaxes Cybersecurity Rules For Defensive Model Access"
   ],
   "events": [
     {
@@ -1085,6 +1086,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-22 07:05 AM",
+      "type": "video_broadcast",
+      "title": "OpenAI Relaxes Cybersecurity Rules For Defensive Model Access",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1819,24 +1831,31 @@
       "pillar": "NEWS",
       "long_form": false,
       "time": "2026-12-21T11:57:33+00:00"
+    },
+    {
+      "title": "OpenAI Relaxes Cybersecurity Rules For Defensive Model Access",
+      "series": "openai-cybersecurity-model",
+      "audience": "beginner",
+      "pillar": "NEWS",
+      "long_form": false,
+      "time": "2026-12-22T07:05:37+00:00"
     }
   ],
   "youtube_units": {
-    "2026-12-13": 2000,
-    "2026-12-14": 2000,
     "2026-12-16": 2000,
     "2026-12-17": 4000,
     "2026-12-18": 4000,
     "2026-12-19": 4000,
-    "2026-12-20": 4000
+    "2026-12-20": 4000,
+    "2026-12-22": 2000
   },
   "broadcast_counts": {
-    "2026-12-14": 1,
     "2026-12-16": 1,
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 1
   }
 }
