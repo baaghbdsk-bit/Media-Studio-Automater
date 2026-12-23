@@ -231,6 +231,19 @@ class StudioEngine:
         counts = self.history.setdefault("broadcast_counts", {})
         return int(counts.get(today, 0))
 
+    def _linkedin_videos_today(self) -> int:
+        today = self._ist_now().date().isoformat()
+        counts = self.history.setdefault("linkedin_video_counts", {})
+        return int(counts.get(today, 0))
+
+    def _record_linkedin_video(self):
+        today = self._ist_now().date().isoformat()
+        counts = self.history.setdefault("linkedin_video_counts", {})
+        counts[today] = int(counts.get(today, 0)) + 1
+        cutoff = (self._ist_now().date() - timedelta(days=7)).isoformat()
+        self.history["linkedin_video_counts"] = {d: v for d, v in counts.items() if d >= cutoff}
+        self._save_history()
+
     def daily_broadcast_cap_reached(self) -> bool:
         """True when today's short-form cap is already satisfied.
 
@@ -465,6 +478,35 @@ class StudioEngine:
                     console.print(f"[dim]Threads note: {t_msg}[/dim]")
         except Exception as ex:
             console.print(f"[dim]Threads broadcast note: {ex}[/dim]")
+
+        # 6. Cross-post 1 everyday video/day to LinkedIn (prefer HOW / OPINION slots)
+        li_cap = int(os.getenv("MAX_DAILY_LINKEDIN_VIDEOS", "1"))
+        li_pillar = str(topic.get("pillar") or "").upper()
+        li_eligible = li_pillar in ("EVERYDAY_HOW", "EVERYDAY_OPINION") or not li_pillar.startswith("EVERYDAY_")
+        if self._linkedin_videos_today() < li_cap and li_eligible:
+            try:
+                from src.linkedin_video_poster import LinkedInVideoPoster, build_linkedin_video_caption
+
+                li_poster = LinkedInVideoPoster(dry_run=self.dry_run)
+                li_caption = build_linkedin_video_caption(topic)
+                if self.dry_run:
+                    console.print(f"[yellow][DRY RUN] Would publish LinkedIn video: {title}[/yellow]")
+                    results["linkedin"] = True
+                elif not li_poster.is_configured:
+                    console.print("[dim]LinkedIn video cross-post skipped (add LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN secrets to enable).[/dim]")
+                elif video_path.is_file():
+                    console.print(f"[bold magenta]💼 Publishing native video to LinkedIn: {title[:55]}...[/bold magenta]")
+                    li_ok, li_msg = li_poster.post_video(str(video_path), li_caption, title=title)
+                    if li_ok:
+                        console.print(f"[bold green]✅ {li_msg}[/bold green]")
+                        results["linkedin"] = True
+                        self._record_linkedin_video()
+                    else:
+                        console.print(f"[yellow]LinkedIn video note: {li_msg}[/yellow]")
+            except Exception as ex:
+                console.print(f"[dim]LinkedIn video cross-post note: {ex}[/dim]")
+        elif li_pillar == "EVERYDAY_GUESS":
+            console.print("[dim]LinkedIn video skipped for EVERYDAY_GUESS slot (reserving daily video for HOW/OPINION).[/dim]")
 
         # Record success (never mutate state during a dry run)
         if any(results.values()) and not self.dry_run:
