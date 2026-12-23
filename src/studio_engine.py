@@ -97,10 +97,24 @@ class StudioEngine:
     def get_fresh_topic(self, audience: str = "beginner",
                         pillar: str = "NEWS",
                         long_form: bool = False) -> Dict[str, Any]:
-        """Pick a topic that has not appeared in the last 30 days."""
+        """Pick a fresh topic that has not appeared recently.
+
+        Short-form slots default to everyday curiosity/challenge/opinion topics
+        written for non-technical viewers. Set NEUBENCH_SHORT_MODE=news to
+        revert to the legacy news-first selector.
+        """
         from src import topic_memory
 
         entries = self._recent_entries()
+        short_mode = os.getenv("NEUBENCH_SHORT_MODE", "everyday").strip().lower()
+        if not long_form and short_mode != "news":
+            from src import everyday_topics
+
+            return everyday_topics.pick_topic(
+                recent_entries=entries,
+                slot_index=self._broadcasts_today(),
+            )
+
         used = topic_memory.recent_titles(entries)
         if not used:
             used = list(self.history.get("posted_topics", []))
@@ -303,19 +317,44 @@ class StudioEngine:
         # 2. Publish to YouTube Shorts
         try:
             yt = YouTubeAutomater()
-            is_news = str(topic.get("pillar") or "").upper() == "NEWS"
+            pillar_upper = str(topic.get("pillar") or "").upper()
+            is_everyday = pillar_upper.startswith("EVERYDAY_")
+            is_news = pillar_upper == "NEWS"
             base_title = " ".join(str(title or "").split())
-            if not is_news and len(base_title) <= 38:
+            dangling = {
+                "a", "an", "the", "and", "or", "but", "for", "to", "of", "in",
+                "on", "at", "by", "with", "over", "into", "from", "is", "are",
+                "was", "were", "not", "this", "that", "as",
+            }
+            if not is_news and not is_everyday and len(base_title) <= 38:
                 base_title = f"{base_title} Explained"
-            elif len(base_title) > 48:
-                base_title = base_title[:48].rsplit(" ", 1)[0].rstrip(".,:;-")
-            yt_title = f"{base_title} #Shorts #AI"
-            yt_desc = (
-                f"⚡ {title}: {summary}\n\n"
-                f"💡 Engineering Rule: {pro_tip}\n\n"
-                "📊 Live 260+ model benchmarks: https://app.neubench.workers.dev\n\n"
-                "#Shorts #AI #MachineLearning #DeepLearning #Python #SoftwareEngineering"
-            )
+            elif len(base_title) > 78:
+                base_title = base_title[:78].rsplit(" ", 1)[0].rstrip(".,:;-")
+                while base_title:
+                    parts = base_title.split()
+                    if parts and parts[-1].lower().strip(".,:;!?-") in dangling:
+                        base_title = " ".join(parts[:-1]).rstrip(".,:;-")
+                    else:
+                        break
+            yt_title = f"{base_title} #Shorts" if is_everyday else f"{base_title} #Shorts #AI"
+            comment_q = str(topic.get("comment_question") or "").strip()
+            if is_everyday:
+                q_line = f"\n\n💬 {comment_q}" if comment_q else ""
+                yt_desc = (
+                    f"{title}\n\n"
+                    f"{summary}{q_line}\n\n"
+                    "Follow NeuBench for simple daily tech, AI & curiosity explained in plain English.\n\n"
+                    "#Shorts #Tech #HowItWorks #DidYouKnow #AI #EverydayTech"
+                )
+                yt_tags = ["Shorts", "Tech", "HowItWorks", "DidYouKnow", "EverydayTech", "AI", "Science"]
+            else:
+                yt_desc = (
+                    f"⚡ {title}: {summary}\n\n"
+                    f"💡 Engineering Rule: {pro_tip}\n\n"
+                    "📊 Live 260+ model benchmarks: https://app.neubench.workers.dev\n\n"
+                    "#Shorts #AI #MachineLearning #DeepLearning #Python #SoftwareEngineering"
+                )
+                yt_tags = ["Shorts", "AI", "MachineLearning", "Python", "DeepLearning", "Tech"]
             if self.dry_run:
                 console.print(f"[yellow][DRY RUN] Would upload YouTube Short: {yt_title}[/yellow]")
                 results["youtube"] = True
@@ -331,6 +370,7 @@ class StudioEngine:
                     video_path=str(video_path),
                     title=yt_title,
                     description=yt_desc,
+                    tags=yt_tags,
                     srt_path=str(srt_path) if srt_path and srt_path.exists() else None
                 )
                 if res:

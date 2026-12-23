@@ -116,18 +116,29 @@ class YouTubeAutomater:
             logger.error(f"Video file not found: {video_path}")
             return None
 
-        # Keep title compact (<60 chars) so mobile doesn't truncate, and never slice #Shorts
-        clean_title = " ".join(str(title or "AI Explained").split())
+        # Keep titles readable on mobile without slicing words or #Shorts mid-sentence.
+        clean_title = " ".join(str(title or "Everyday Tech Explained").split())
+        dangling = {
+            "a", "an", "the", "and", "or", "but", "for", "to", "of", "in",
+            "on", "at", "by", "with", "over", "into", "from", "is", "are",
+            "was", "were", "not", "this", "that", "as",
+        }
         if "#shorts" not in clean_title.lower():
-            if len(clean_title) > 48:
-                clean_title = clean_title[:48].rsplit(" ", 1)[0].rstrip(".,:;-")
+            if len(clean_title) > 78:
+                clean_title = clean_title[:78].rsplit(" ", 1)[0].rstrip(".,:;-")
+                while clean_title:
+                    parts = clean_title.split()
+                    if parts and parts[-1].lower().strip(".,:;!?-") in dangling:
+                        clean_title = " ".join(parts[:-1]).rstrip(".,:;-")
+                    else:
+                        break
             title = f"{clean_title} #Shorts"
         else:
-            title = clean_title[:95]
+            title = clean_title[:100]
 
-        default_tags = ["Shorts", "AI", "MachineLearning", "Python", "DeepLearning", "Tech"]
+        default_tags = ["Shorts", "Tech", "EverydayTech", "AI", "HowItWorks", "DidYouKnow"]
         if tags:
-            merged_tags = list(set(tags + default_tags))
+            merged_tags = list(dict.fromkeys(tags))
         else:
             merged_tags = default_tags
 

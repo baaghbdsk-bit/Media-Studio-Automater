@@ -175,6 +175,7 @@ def is_duplicate(candidate: Dict[str, Any],
     if not title:
         return True
     cand_series = str(candidate.get("series") or "")
+    cand_tokens = set(tokens(title))
     for entry in entries:
         if not is_within(entry, days, now):
             continue
@@ -185,6 +186,12 @@ def is_duplicate(candidate: Dict[str, Any],
             return True
         if similarity(title, old_title) >= threshold:
             return True
+        # Extra guard against same-day rewrites of the exact same subject
+        # (e.g., two differently worded news headlines about one product/person).
+        if is_within(entry, 1, now) and cand_tokens:
+            shared = cand_tokens & set(tokens(old_title))
+            if len(shared) >= 2:
+                return True
     return False
 
 

@@ -127,7 +127,10 @@ def generate_scene_spec(topic_data: Dict[str, Any]) -> Dict[str, Any]:
     title = str(topic_data.get("title") or "How Modern AI Systems Work")
     summary = str(topic_data.get("summary") or "")
     hook = str(topic_data.get("hook") or "")
+    analogy = str(topic_data.get("analogy") or "")
+    comment_q = str(topic_data.get("comment_question") or "")
     pillar = str(topic_data.get("pillar") or "TECH")
+    is_everyday = pillar.upper().startswith("EVERYDAY_")
     qa_feedback = str(topic_data.get("qa_feedback") or "").strip()
 
     if api_key:
@@ -136,7 +139,53 @@ def generate_scene_spec(topic_data: Dict[str, Any]) -> Dict[str, Any]:
             if qa_feedback
             else ""
         )
-        prompt = f"""You are an elite motion-graphics director (Vox, Kurzgesagt, Apple Keynote, ByteByteGo).
+        if is_everyday:
+            prompt = f"""You are a viral short-form visual storyteller (like Kurzgesagt / Vox / MinutePhysics) making tech fun for EVERYDAY non-technical people.
+Create a crisp, bright Light-Mode 9:16 vertical animated explainer spec for:
+Title: {title}
+Angle: {pillar}
+Opening Hook: {hook}
+Simple Explanation: {summary}
+Everyday Analogy: {analogy}
+Final Comment Question: {comment_q}
+{feedback_block}
+
+CRITICAL RULES FOR BROAD AUDIENCE:
+1. ZERO developer jargon! No acronyms, no APIs, no code, no terminal screens. Explain like you're talking to a curious friend over coffee.
+2. NEVER use "terminal_card" or "code_diff". Use "custom_svg" (at least 2 scenes!), "compare_stack", "pipeline_steps", or "scorecard".
+3. Pick the freshest light `theme`: "product_ui", "kinetic_split", or "editorial_news".
+4. `custom_svg` scenes MUST use crisp flat vector metaphors (`viewBox="0 0 900 540"`, light background `#FFFFFF`/`#F8FAFC`, bold friendly shapes/icons/arrows, dark readable text `#0F172A`, minimum `font-size="24"` inside SVG).
+5. TIGHT 18-28 SECOND PACING: Exactly 4 to 5 punchy scenes!
+   - Scene 1 (0-3s): Curiosity hook question directly matching the title.
+   - Scene 2-3: Visual secret + everyday analogy so anyone gets the "aha!" moment instantly.
+   - Scene 4/5: Short takeaway + ask the exact Final Comment Question so viewers comment!
+6. Match exact `data` schemas:
+   - "custom_svg": {{"card_title": str, "svg": "<svg viewBox='0 0 900 540'>...</svg>", "takeaway_pill": str}}
+   - "compare_stack": {{"top_title": str, "top_badge": str, "top_left": str, "top_right": str, "bot_title": str, "bot_badge": str, "bot_lines": [str, str]}}
+   - "pipeline_steps": {{"source_title": str, "source_sub": str, "source_tag": str, "items": [{{"tag": str, "text": str, "meta": str, "highlight": bool}}]}}
+   - "scorecard": {{"col_a": str, "col_b": str, "rows": [{{"metric": str, "val_a": str, "val_b": str}}], "hero_title": str, "hero_sub": str}}
+
+Output ONLY valid JSON matching:
+{{
+  "title": "{title}",
+  "theme": "product_ui" | "kinetic_split" | "editorial_news",
+  "scenes": [
+    {{
+      "hud_label": "01 // SHORT LABEL",
+      "accent": "cyan" | "amber" | "emerald" | "rose" | "violet",
+      "eyebrow": "SHORT TAG",
+      "headline": "TWO TO FIVE WORDS",
+      "template": "custom_svg",
+      "data": {{...}},
+      "sfx": "whoosh" | "impact" | "ping" | "chime" | "sparkle" | "click" | "none",
+      "spoken": "1-2 short natural conversational sentences.",
+      "caption": "Short punchy on-screen caption.",
+      "highlight": "key word inside caption"
+    }}
+  ]
+}}"""
+        else:
+            prompt = f"""You are an elite motion-graphics director (Vox, Kurzgesagt, Apple Keynote, ByteByteGo).
 Create a visually UNIQUE, Light-Mode 9:16 vertical explainer video spec for:
 Title: {title}
 Pillar: {pillar}
@@ -209,12 +258,105 @@ Output ONLY valid JSON matching:
 
 def _deterministic_scene_spec(topic_data: Dict[str, Any]) -> Dict[str, Any]:
     title = str(topic_data.get("title") or "Tech Update")
+    pillar = str(topic_data.get("pillar") or "")
     hook = str(topic_data.get("hook") or f"Here is what changed in {title}.")
     summary = str(topic_data.get("summary") or hook)
-    problem = str(topic_data.get("problem") or f"Old workflows split context and hide limits.")
-    solution = str(topic_data.get("solution") or f"The new unified approach tracks everything in one place.")
+    analogy = str(topic_data.get("analogy") or summary)
+    problem = str(topic_data.get("problem") or "Old workflows split context and hide limits.")
+    solution = str(topic_data.get("solution") or "The new unified approach tracks everything in one place.")
     example = str(topic_data.get("example") or summary)
     takeaway = str(topic_data.get("takeaway") or f"Adapt your workflow early to {title}.")
+    comment_q = str(topic_data.get("comment_question") or "What do you think? Tell us in the comments!")
+
+    if pillar.upper().startswith("EVERYDAY_"):
+        return {
+            "title": title,
+            "theme": "product_ui",
+            "scenes": [
+                {
+                    "hud_label": "01 // CURIOUS?",
+                    "accent": "cyan",
+                    "eyebrow": "EVERYDAY TECH",
+                    "headline": title[:30].upper(),
+                    "template": "compare_stack",
+                    "data": {
+                        "top_title": "WHAT MOST PEOPLE THINK",
+                        "top_badge": "WAIT...",
+                        "top_left": "Just a guess?",
+                        "top_right": "Not quite",
+                        "bot_title": "THE REAL QUESTION",
+                        "bot_badge": "WATCH",
+                        "bot_lines": [hook[:75], "Here is the simple answer."],
+                    },
+                    "sfx": "ping",
+                    "spoken": hook,
+                    "caption": hook,
+                    "highlight": title.split()[0] if title.split() else "",
+                },
+                {
+                    "hud_label": "02 // THE SECRET",
+                    "accent": "amber",
+                    "eyebrow": "PLAIN ENGLISH",
+                    "headline": "HERE IS HOW IT WORKS",
+                    "template": "pipeline_steps",
+                    "data": {
+                        "source_title": title[:34],
+                        "source_sub": "Simple everyday breakdown",
+                        "source_tag": "SIMPLE",
+                        "items": [
+                            {"tag": "IDEA", "text": summary[:72], "meta": "Why", "highlight": True},
+                            {"tag": "THINK", "text": analogy[:72], "meta": "Analogy", "highlight": False},
+                            {"tag": "REAL LIFE", "text": example[:72], "meta": "Example", "highlight": False},
+                        ],
+                    },
+                    "sfx": "whoosh",
+                    "spoken": summary,
+                    "caption": summary,
+                    "highlight": "actually",
+                },
+                {
+                    "hud_label": "03 // PICTURE IT",
+                    "accent": "violet",
+                    "eyebrow": "EASY ANALOGY",
+                    "headline": "NOW IT MAKES SENSE",
+                    "template": "compare_stack",
+                    "data": {
+                        "top_title": "SIMPLE ANALOGY",
+                        "top_badge": "MENTAL MODEL",
+                        "top_left": analogy[:58],
+                        "top_right": "Everyday life",
+                        "bot_title": "IN REAL LIFE",
+                        "bot_badge": "AHA!",
+                        "bot_lines": [solution[:75], example[:75]],
+                    },
+                    "sfx": "impact",
+                    "spoken": f"{analogy} {example}",
+                    "caption": analogy,
+                    "highlight": "like",
+                },
+                {
+                    "hud_label": "04 // YOUR TURN",
+                    "accent": "emerald",
+                    "eyebrow": "TAKEAWAY",
+                    "headline": "TELL US BELOW",
+                    "template": "scorecard",
+                    "data": {
+                        "col_a": "QUICK ANSWER",
+                        "col_b": "YOUR TAKE",
+                        "rows": [
+                            {"metric": "REMEMBER", "val_a": takeaway[:24], "val_b": "Comment!"},
+                        ],
+                        "hero_title": takeaway[:46].upper(),
+                        "hero_sub": comment_q[:54].upper(),
+                    },
+                    "sfx": "chime",
+                    "spoken": f"{takeaway} {comment_q}",
+                    "caption": comment_q,
+                    "highlight": "comments",
+                },
+            ],
+        }
+
     return {
         "title": title,
         "scenes": [
