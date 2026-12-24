@@ -13,12 +13,59 @@ Never logs or exposes tokens.
 from __future__ import annotations
 
 import os
+import shutil
+import subprocess
+import tempfile
 import time
 import urllib.parse
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 import requests
+
+
+def prepare_linkedin_video(video_path: Path) -> Tuple[Path, bool]:
+    """Reframe a 9:16 Short (1080x1920) to a crisp 4:5 (1080x1350) LinkedIn video.
+
+    Crops the 270px YouTube Shorts bottom UI buffer (keeping the top HUD bar,
+    main diagram, and bottom caption box 100% intact), then pads lightly with a
+    soft matching blur to 4:5 so the video looks zoomed-in, bold, and fits cleanly
+    on both LinkedIn desktop modals and mobile feeds.
+    Returns (path_to_upload, should_delete_after).
+    """
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg or not video_path.is_file():
+        return video_path, False
+
+    fd, out_name = tempfile.mkstemp(prefix="li_4x5_", suffix=".mp4")
+    os.close(fd)
+    out_path = Path(out_name)
+
+    filter_complex = (
+        "[0:v]crop=1080:1650:0:0,split=2[bg][fg];"
+        "[bg]scale=1080:1350:force_original_aspect_ratio=increase,crop=1080:1350,boxblur=25:5,eq=brightness=0.05[b];"
+        "[fg]scale=-2:1350[f];"
+        "[b][f]overlay=(W-w)/2:(H-h)/2,setsar=1[v]"
+    )
+    cmd = [
+        ffmpeg, "-y", "-v", "error",
+        "-i", str(video_path),
+        "-filter_complex", filter_complex,
+        "-map", "[v]", "-map", "0:a?",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+        "-pix_fmt", "yuv420p",
+        "-c:a", "copy",
+        "-movflags", "+faststart",
+        str(out_path),
+    ]
+    try:
+        subprocess.run(cmd, check=True, timeout=180)
+        if out_path.is_file() and out_path.stat().st_size > 0:
+            return out_path, True
+    except Exception:
+        pass
+    out_path.unlink(missing_ok=True)
+    return video_path, False
 
 
 def _api_version() -> str:
@@ -89,7 +136,7 @@ class LinkedInVideoPoster:
         }
 
     def post_video(self, video_path: str, caption: str, title: str = "") -> Tuple[bool, str]:
-        """Upload an MP4 and publish a native LinkedIn video post."""
+        """Upload a crisp 4:5 LinkedIn-native MP4 and publish a native video post."""
         path = Path(video_path)
         if self.dry_run:
             return True, f"[DRY RUN] LinkedIn video simulated: {path.name} ({caption[:60]}...)"
@@ -100,9 +147,17 @@ class LinkedInVideoPoster:
         if not path.is_file():
             return False, f"Video file not found: {video_path}"
 
+        upload_path, cleanup_tmp = prepare_linkedin_video(path)
+        try:
+            return self._upload_and_publish(upload_path, caption, title)
+        finally:
+            if cleanup_tmp:
+                upload_path.unlink(missing_ok=True)
+
+    def _upload_and_publish(self, path: Path, caption: str, title: str = "") -> Tuple[bool, str]:
         file_size = path.stat().st_size
         if file_size <= 0:
-            return False, f"Video file is empty: {video_path}"
+            return False, f"Video file is empty: {path}"
 
         # 1. Initialize video upload
         init_payload = {
