@@ -100,7 +100,8 @@
     "Friend AI Pendant Adds Errands for Nine Hundred Dollars",
     "How does your finger click a glass screen?",
     "What actually happens when you delete a photo?",
-    "Can your phone actually hear you talking?"
+    "Can your phone actually hear you talking?",
+    "How does Shazam name a song in 3 seconds?"
   ],
   "events": [
     {
@@ -1170,6 +1171,18 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-25 03:53 PM",
+      "type": "video_broadcast",
+      "title": "How does Shazam name a song in 3 seconds?",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false,
+        "linkedin": true
+      }
     }
   ],
   "topic_log": [
@@ -1960,6 +1973,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2026-12-25T11:58:06+00:00"
+    },
+    {
+      "title": "How does Shazam name a song in 3 seconds?",
+      "series": "how-shazam-works",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2026-12-25T15:53:09+00:00"
     }
   ],
   "youtube_units": {
@@ -1969,7 +1990,7 @@
     "2026-12-22": 4000,
     "2026-12-23": 4000,
     "2026-12-24": 4000,
-    "2026-12-25": 2000
+    "2026-12-25": 4000
   },
   "broadcast_counts": {
     "2026-12-18": 2,
@@ -1979,9 +2000,10 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
-    "2026-12-25": 1
+    "2026-12-25": 2
   },
   "linkedin_video_counts": {
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
   }
 }
