@@ -101,7 +101,8 @@
     "How does your finger click a glass screen?",
     "What actually happens when you delete a photo?",
     "Can your phone actually hear you talking?",
-    "How does Shazam name a song in 3 seconds?"
+    "How does Shazam name a song in 3 seconds?",
+    "Why is Incognito Mode NOT actually private?"
   ],
   "events": [
     {
@@ -1183,6 +1184,17 @@
         "threads": false,
         "linkedin": true
       }
+    },
+    {
+      "time": "2026-12-26 11:20 AM",
+      "type": "video_broadcast",
+      "title": "Why is Incognito Mode NOT actually private?",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -1981,26 +1993,34 @@
       "pillar": "EVERYDAY_HOW",
       "long_form": false,
       "time": "2026-12-25T15:53:09+00:00"
+    },
+    {
+      "title": "Why is Incognito Mode NOT actually private?",
+      "series": "incognito-myth",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_GUESS",
+      "long_form": false,
+      "time": "2026-12-26T11:20:59+00:00"
     }
   ],
   "youtube_units": {
-    "2026-12-18": 4000,
     "2026-12-19": 4000,
     "2026-12-20": 4000,
     "2026-12-22": 4000,
     "2026-12-23": 4000,
     "2026-12-24": 4000,
-    "2026-12-25": 4000
+    "2026-12-25": 4000,
+    "2026-12-26": 2000
   },
   "broadcast_counts": {
-    "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 2,
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
-    "2026-12-25": 2
+    "2026-12-25": 2,
+    "2026-12-26": 1
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
