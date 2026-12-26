@@ -102,7 +102,8 @@
     "What actually happens when you delete a photo?",
     "Can your phone actually hear you talking?",
     "How does Shazam name a song in 3 seconds?",
-    "Why is Incognito Mode NOT actually private?"
+    "Why is Incognito Mode NOT actually private?",
+    "How does Google Maps know traffic is red?"
   ],
   "events": [
     {
@@ -1195,6 +1196,18 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-26 12:04 PM",
+      "type": "video_broadcast",
+      "title": "How does Google Maps know traffic is red?",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false,
+        "linkedin": true
+      }
     }
   ],
   "topic_log": [
@@ -2001,6 +2014,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2026-12-26T11:20:59+00:00"
+    },
+    {
+      "title": "How does Google Maps know traffic is red?",
+      "series": "google-maps-traffic",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2026-12-26T12:04:36+00:00"
     }
   ],
   "youtube_units": {
@@ -2010,7 +2031,7 @@
     "2026-12-23": 4000,
     "2026-12-24": 4000,
     "2026-12-25": 4000,
-    "2026-12-26": 2000
+    "2026-12-26": 4000
   },
   "broadcast_counts": {
     "2026-12-19": 2,
@@ -2020,10 +2041,11 @@
     "2026-12-23": 2,
     "2026-12-24": 2,
     "2026-12-25": 2,
-    "2026-12-26": 1
+    "2026-12-26": 2
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
   }
 }
