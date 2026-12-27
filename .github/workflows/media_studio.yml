@@ -115,6 +115,7 @@ jobs:
           LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
           EDGE_TTS_PROXY: ${{ secrets.EDGE_TTS_PROXY }}
           INSTAGRAM_ENABLED: 'false'
+          MAX_DAILY_LINKEDIN_VIDEOS: '0'
           STRICT_PUBLISH_CHANNELS: 'youtube'
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           TOPIC: ${{ github.event.inputs.topic || '' }}

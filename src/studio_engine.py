@@ -479,8 +479,8 @@ class StudioEngine:
         except Exception as ex:
             console.print(f"[dim]Threads broadcast note: {ex}[/dim]")
 
-        # 6. Cross-post 1 everyday video/day to LinkedIn (prefer HOW / OPINION slots)
-        li_cap = int(os.getenv("MAX_DAILY_LINKEDIN_VIDEOS", "1"))
+        # 6. LinkedIn native video cross-post (disabled by default: text/carousels outperformed video ~5x)
+        li_cap = int(os.getenv("MAX_DAILY_LINKEDIN_VIDEOS", "0"))
         li_pillar = str(topic.get("pillar") or "").upper()
         li_eligible = li_pillar in ("EVERYDAY_HOW", "EVERYDAY_OPINION") or not li_pillar.startswith("EVERYDAY_")
         if self._linkedin_videos_today() < li_cap and li_eligible:
