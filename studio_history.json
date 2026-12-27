@@ -104,7 +104,8 @@
     "How does Shazam name a song in 3 seconds?",
     "Why is Incognito Mode NOT actually private?",
     "How does Google Maps know traffic is red?",
-    "Does closing apps actually save battery?"
+    "Does closing apps actually save battery?",
+    "Wi-Fi vs Mobile Data — what's the real difference?"
   ],
   "events": [
     {
@@ -1220,6 +1221,18 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-27 03:48 PM",
+      "type": "video_broadcast",
+      "title": "Wi-Fi vs Mobile Data — what's the real difference?",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false,
+        "linkedin": true
+      }
     }
   ],
   "topic_log": [
@@ -2042,6 +2055,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2026-12-27T11:58:33+00:00"
+    },
+    {
+      "title": "Wi-Fi vs Mobile Data — what's the real difference?",
+      "series": "wifi-vs-mobile-data",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2026-12-27T15:48:18+00:00"
     }
   ],
   "youtube_units": {
@@ -2051,7 +2072,7 @@
     "2026-12-24": 4000,
     "2026-12-25": 4000,
     "2026-12-26": 4000,
-    "2026-12-27": 2000
+    "2026-12-27": 4000
   },
   "broadcast_counts": {
     "2026-12-20": 2,
@@ -2061,11 +2082,12 @@
     "2026-12-24": 2,
     "2026-12-25": 2,
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 1
   }
 }
