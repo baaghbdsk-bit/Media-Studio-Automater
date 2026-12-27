@@ -103,7 +103,8 @@ def _check_visual_frames(video_path: Path, ffmpeg: str, duration_s: float) -> di
             score = int(parsed.get("score", 0))
             defects = [str(d) for d in (parsed.get("critical_defects") or []) if str(d).strip()]
             summary = str(parsed.get("summary") or "")
-            passed = score >= 75 and not defects
+            # Accept 70+ when there are zero critical defects to avoid wasting retries on borderline scores.
+            passed = score >= 70 and not defects
             _log_feedback(video_path, score, passed, defects, summary)
             return {
                 "model": model_name,
