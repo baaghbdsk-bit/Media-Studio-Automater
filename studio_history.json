@@ -106,7 +106,8 @@
     "How does Google Maps know traffic is red?",
     "Does closing apps actually save battery?",
     "Wi-Fi vs Mobile Data — what's the real difference?",
-    "Why does your phone die faster in the cold?"
+    "Why does your phone die faster in the cold?",
+    "How does Netflix know what you'll watch next?"
   ],
   "events": [
     {
@@ -1245,6 +1246,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-28 11:57 AM",
+      "type": "video_broadcast",
+      "title": "How does Netflix know what you'll watch next?",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2083,6 +2095,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2026-12-28T07:25:37+00:00"
+    },
+    {
+      "title": "How does Netflix know what you'll watch next?",
+      "series": "netflix-recommendations",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2026-12-28T11:57:36+00:00"
     }
   ],
   "youtube_units": {
@@ -2092,7 +2112,7 @@
     "2026-12-25": 4000,
     "2026-12-26": 4000,
     "2026-12-27": 4000,
-    "2026-12-28": 2000
+    "2026-12-28": 4000
   },
   "broadcast_counts": {
     "2026-12-21": 2,
@@ -2102,7 +2122,7 @@
     "2026-12-25": 2,
     "2026-12-26": 2,
     "2026-12-27": 2,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
