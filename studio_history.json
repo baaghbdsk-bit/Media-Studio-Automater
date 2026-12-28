@@ -105,7 +105,8 @@
     "Why is Incognito Mode NOT actually private?",
     "How does Google Maps know traffic is red?",
     "Does closing apps actually save battery?",
-    "Wi-Fi vs Mobile Data — what's the real difference?"
+    "Wi-Fi vs Mobile Data — what's the real difference?",
+    "Why does your phone die faster in the cold?"
   ],
   "events": [
     {
@@ -1233,6 +1234,17 @@
         "threads": false,
         "linkedin": true
       }
+    },
+    {
+      "time": "2026-12-28 07:25 AM",
+      "type": "video_broadcast",
+      "title": "Why does your phone die faster in the cold?",
+      "details": {
+        "youtube": true,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2063,26 +2075,34 @@
       "pillar": "EVERYDAY_HOW",
       "long_form": false,
       "time": "2026-12-27T15:48:18+00:00"
+    },
+    {
+      "title": "Why does your phone die faster in the cold?",
+      "series": "cold-weather-battery",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_GUESS",
+      "long_form": false,
+      "time": "2026-12-28T07:25:37+00:00"
     }
   ],
   "youtube_units": {
-    "2026-12-20": 4000,
     "2026-12-22": 4000,
     "2026-12-23": 4000,
     "2026-12-24": 4000,
     "2026-12-25": 4000,
     "2026-12-26": 4000,
-    "2026-12-27": 4000
+    "2026-12-27": 4000,
+    "2026-12-28": 2000
   },
   "broadcast_counts": {
-    "2026-12-20": 2,
     "2026-12-21": 2,
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
     "2026-12-25": 2,
     "2026-12-26": 2,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 1
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
