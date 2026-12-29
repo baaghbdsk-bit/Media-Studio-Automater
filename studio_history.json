@@ -108,7 +108,8 @@
     "Wi-Fi vs Mobile Data — what's the real difference?",
     "Why does your phone die faster in the cold?",
     "How does Netflix know what you'll watch next?",
-    "Which text is a scam? Spot the clue"
+    "Which text is a scam? Spot the clue",
+    "What happens in 1 second when you tap 'Pay'?"
   ],
   "events": [
     {
@@ -1269,6 +1270,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-29 03:49 PM",
+      "type": "video_broadcast",
+      "title": "What happens in 1 second when you tap 'Pay'?",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2123,6 +2135,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2026-12-29T13:29:53+00:00"
+    },
+    {
+      "title": "What happens in 1 second when you tap 'Pay'?",
+      "series": "tap-to-pay-explained",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2026-12-29T15:49:16+00:00"
     }
   ],
   "youtube_units": {
@@ -2142,7 +2162,7 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 2,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
