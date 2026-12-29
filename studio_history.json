@@ -107,7 +107,8 @@
     "Does closing apps actually save battery?",
     "Wi-Fi vs Mobile Data — what's the real difference?",
     "Why does your phone die faster in the cold?",
-    "How does Netflix know what you'll watch next?"
+    "How does Netflix know what you'll watch next?",
+    "Which text is a scam? Spot the clue"
   ],
   "events": [
     {
@@ -1257,6 +1258,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-29 01:29 PM",
+      "type": "video_broadcast",
+      "title": "Which text is a scam? Spot the clue",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2103,6 +2115,14 @@
       "pillar": "EVERYDAY_HOW",
       "long_form": false,
       "time": "2026-12-28T11:57:36+00:00"
+    },
+    {
+      "title": "Which text is a scam? Spot the clue",
+      "series": "scam-text-clues",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_GUESS",
+      "long_form": false,
+      "time": "2026-12-29T13:29:53+00:00"
     }
   ],
   "youtube_units": {
@@ -2115,14 +2135,14 @@
     "2026-12-28": 4000
   },
   "broadcast_counts": {
-    "2026-12-21": 2,
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
     "2026-12-25": 2,
     "2026-12-26": 2,
     "2026-12-27": 2,
-    "2026-12-28": 2
+    "2026-12-28": 2,
+    "2026-12-29": 1
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
