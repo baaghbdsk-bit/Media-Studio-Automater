@@ -110,7 +110,8 @@
     "How does Netflix know what you'll watch next?",
     "Which text is a scam? Spot the clue",
     "What happens in 1 second when you tap 'Pay'?",
-    "Why do QR codes still work when torn?"
+    "Why do QR codes still work when torn?",
+    "How does Face ID work in pitch darkness?"
   ],
   "events": [
     {
@@ -1293,6 +1294,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-30 03:51 PM",
+      "type": "video_broadcast",
+      "title": "How does Face ID work in pitch darkness?",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2163,6 +2175,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2026-12-30T12:04:14+00:00"
+    },
+    {
+      "title": "How does Face ID work in pitch darkness?",
+      "series": "face-id-darkness",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2026-12-30T15:51:33+00:00"
     }
   ],
   "youtube_units": {
@@ -2182,7 +2202,7 @@
     "2026-12-27": 2,
     "2026-12-28": 2,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 2
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
