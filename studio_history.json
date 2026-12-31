@@ -112,7 +112,8 @@
     "What happens in 1 second when you tap 'Pay'?",
     "Why do QR codes still work when torn?",
     "How does Face ID work in pitch darkness?",
-    "Why does Wi-Fi slow down at night?"
+    "Why does Wi-Fi slow down at night?",
+    "How does your phone know which way is up?"
   ],
   "events": [
     {
@@ -1317,6 +1318,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2026-12-31 03:48 PM",
+      "type": "video_broadcast",
+      "title": "How does your phone know which way is up?",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2203,6 +2215,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2026-12-31T11:59:08+00:00"
+    },
+    {
+      "title": "How does your phone know which way is up?",
+      "series": "phone-rotation-sensor",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2026-12-31T15:48:34+00:00"
     }
   ],
   "youtube_units": {
@@ -2222,7 +2242,7 @@
     "2026-12-28": 2,
     "2026-12-29": 2,
     "2026-12-30": 2,
-    "2026-12-31": 1
+    "2026-12-31": 2
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
