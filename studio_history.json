@@ -114,7 +114,8 @@
     "How does Face ID work in pitch darkness?",
     "Why does Wi-Fi slow down at night?",
     "How does your phone know which way is up?",
-    "Is Bluetooth really draining your battery?"
+    "Is Bluetooth really draining your battery?",
+    "Why do cookies follow you around the web?"
   ],
   "events": [
     {
@@ -1341,6 +1342,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2027-01-01 11:58 AM",
+      "type": "video_broadcast",
+      "title": "Why do cookies follow you around the web?",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2243,6 +2255,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2027-01-01T07:38:38+00:00"
+    },
+    {
+      "title": "Why do cookies follow you around the web?",
+      "series": "cookies-explained-simple",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2027-01-01T11:58:11+00:00"
     }
   ],
   "youtube_units": {
@@ -2262,7 +2282,7 @@
     "2026-12-29": 2,
     "2026-12-30": 2,
     "2026-12-31": 2,
-    "2027-01-01": 1
+    "2027-01-01": 2
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
