@@ -116,7 +116,8 @@
     "How does your phone know which way is up?",
     "Is Bluetooth really draining your battery?",
     "Why do cookies follow you around the web?",
-    "Why do screens crack from tiny corner drops?"
+    "Why do screens crack from tiny corner drops?",
+    "Why do planes ask for Airplane Mode?"
   ],
   "events": [
     {
@@ -1365,6 +1366,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2027-01-02 12:05 PM",
+      "type": "video_broadcast",
+      "title": "Why do planes ask for Airplane Mode?",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2283,6 +2295,14 @@
       "pillar": "EVERYDAY_GUESS",
       "long_form": false,
       "time": "2027-01-02T07:06:32+00:00"
+    },
+    {
+      "title": "Why do planes ask for Airplane Mode?",
+      "series": "airplane-mode-reason",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_HOW",
+      "long_form": false,
+      "time": "2027-01-02T12:05:03+00:00"
     }
   ],
   "youtube_units": {
@@ -2302,7 +2322,7 @@
     "2026-12-30": 2,
     "2026-12-31": 2,
     "2027-01-01": 2,
-    "2027-01-02": 1
+    "2027-01-02": 2
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
