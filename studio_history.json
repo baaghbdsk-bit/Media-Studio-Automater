@@ -115,7 +115,8 @@
     "Why does Wi-Fi slow down at night?",
     "How does your phone know which way is up?",
     "Is Bluetooth really draining your battery?",
-    "Why do cookies follow you around the web?"
+    "Why do cookies follow you around the web?",
+    "Why do screens crack from tiny corner drops?"
   ],
   "events": [
     {
@@ -1353,6 +1354,17 @@
         "pinterest": true,
         "threads": false
       }
+    },
+    {
+      "time": "2027-01-02 07:06 AM",
+      "type": "video_broadcast",
+      "title": "Why do screens crack from tiny corner drops?",
+      "details": {
+        "youtube": false,
+        "instagram_reel": false,
+        "pinterest": true,
+        "threads": false
+      }
     }
   ],
   "topic_log": [
@@ -2263,6 +2275,14 @@
       "pillar": "EVERYDAY_HOW",
       "long_form": false,
       "time": "2027-01-01T11:58:11+00:00"
+    },
+    {
+      "title": "Why do screens crack from tiny corner drops?",
+      "series": "screen-crack-corner",
+      "audience": "everyone",
+      "pillar": "EVERYDAY_GUESS",
+      "long_form": false,
+      "time": "2027-01-02T07:06:32+00:00"
     }
   ],
   "youtube_units": {
@@ -2275,14 +2295,14 @@
     "2026-12-28": 4000
   },
   "broadcast_counts": {
-    "2026-12-25": 2,
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 2,
     "2026-12-29": 2,
     "2026-12-30": 2,
     "2026-12-31": 2,
-    "2027-01-01": 2
+    "2027-01-01": 2,
+    "2027-01-02": 1
   },
   "linkedin_video_counts": {
     "2026-12-24": 1,
